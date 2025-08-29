@@ -34,11 +34,6 @@ export default function List({
         }
     };
 
-    const handleCancelTitle = () => {
-        setTitle(list.name);
-        setIsEditingTitle(false);
-    }
-
     const handleDeleteList = async () => {
         if (confirm('このリストとすべてのカードを削除しますか？')) {
             await onDeleteList(list._id!.toString())
